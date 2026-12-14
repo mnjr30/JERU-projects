@@ -1,0 +1,25 @@
+# Normalise line endings so the repo behaves the same on every machine.
+#
+# This matters most for the shell hooks: a .sh file checked out with CRLF
+# endings fails under Git Bash with "bad interpreter: /usr/bin/env bash^M".
+# Forcing LF for text keeps scripts runnable and stops whole-file diffs on
+# Windows checkouts.
+* text=auto eol=lf
+
+*.sh   text eol=lf
+*.ts   text eol=lf
+*.js   text eol=lf
+*.mjs  text eol=lf
+*.json text eol=lf
+*.css  text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.woff binary
+*.woff2 binary

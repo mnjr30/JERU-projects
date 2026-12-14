@@ -1,0 +1,23 @@
+{
+  "name": "bitcoin-playbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A grounded Bitcoin playbook for salaried investors in India: tips, real-data charts, and the Indian VDA tax model.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node --watch src/server.ts",
+    "test": "node --test test/",
+    "test:watch": "node --test --watch test/",
+    "typecheck": "tsc --noEmit",
+    "refresh-data": "node scripts/fetch-market-data.ts",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
